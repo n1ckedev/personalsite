@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Multi Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="matrix-canvas"></canvas>
+
+    <div class="window">
+        <div class="title-bar">
+            <span>[ SECURE LOGIN ]</span>
+            
+        </div>
+        <div class="content">
+            <div id="login-panel">
+                <h2>[ LOGIN ]</h2>
+                <img src="https://i.ibb.co/BVGCL8SD/Senza-titolo-2.png" alt="Login Icon" class="panel-image">
+                <p class="subtitle"></p>
+                <form id="login-form">
+                    <label for="username">> username</label>
+                    <input type="text" id="username" name="username" required>
+                    
+                    <label for="password">> password</label>
+                    <input type="password" id="password" name="password" required>
+                    
+                    <button type="submit">INITIALIZE CONNECTION</button>
+                </form>
+            </div>
+
+            <div id="webhook-panel" class="hidden">
+                <h2>[ DISCORD WEBHOOK ]</h2>
+                <img src="https://i.ibb.co/BVGCL8SD/Senza-titolo-2.png" alt="Webhook Icon" class="panel-image">
+                <form id="webhook-form">
+                    <label for="webhook-url">> Discord Webhook URL</label>
+                    <input type="text" id="webhook-url" placeholder="Inserisci l'URL del webhook qui..." required>
+                    
+                    <label for="embed-title">> Titolo</label>
+                    <input type="text" id="embed-title" required>
+                    
+                    <label for="embed-color">> Colore (esadecimale)</label>
+                    <input type="color" id="embed-color" value="#00FF00">
+
+                    <label for="embed-description">> Descrizione</label>
+                    <textarea id="embed-description" rows="4"></textarea>
+
+                    <label for="embed-image">> Immagine URL (opzionale)</label>
+                    <input type="text" id="embed-image" placeholder="https://example.com/image.png">
+
+                    <button type="button" id="send-payload-btn">SEND PAYLOAD</button>
+                </form>
+            </div>
+
+            <div id="console">
+                <p>> system version: 3.2.1</p>
+                <p>> status: awaiting input...</p>
+                <p id="console-output"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

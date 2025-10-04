@@ -1,0 +1,140 @@
+/* Stile generale e font */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #000;
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* Animazione di sfondo Matrix */
+#matrix-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+/* Finestra principale */
+.window {
+    width: 550px;
+    border: 2px solid #000000;
+    background-color: rgba(0, 15, 0, 0.85);
+    box-shadow: 0 0 20px #000000;
+    backdrop-filter: blur(3px);
+}
+
+.title-bar {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 5px 10px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: move;
+}
+
+.title-bar .buttons span {
+    margin-left: 10px;
+}
+
+.content {
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 0.8em;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+/* Stile per i form e gli input */
+form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input[type="text"],
+form input[type="password"],
+form textarea {
+    width: 100%;
+    background-color: #000000;
+    border: 1px solid #000000;
+    color: #ffffff;
+    padding: 8px;
+    margin-bottom: 15px;
+    font-family: inherit;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    box-shadow: 0 0 10px #000000;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: transparent;
+    border: 2px solid #000000;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: all 0.2s ease-in-out;
+}
+
+form button:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Console di output */
+#console {
+    border-top: 1px solid #000000;
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 0.9em;
+    height: 60px;
+}
+
+#console-output {
+    color: #FF0000; /* Rosso per errori/output importanti */
+}
+
+/* Utility per nascondere elementi */
+.hidden {
+    display: none;
+}
+
+.panel-image {
+    display: block;
+    margin: 15px auto;
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: rgba(0, 255, 0, 0.05);
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+}
